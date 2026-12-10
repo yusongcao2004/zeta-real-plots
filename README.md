@@ -1,5 +1,7 @@
 # The zeta function on the real axis
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I plotted ζ(s) and its first derivative to see how quickly they change near the pole at s = 1. The blue curve shows the function and the orange curve shows its derivative.
 
 - [Full view](examples/zeta-main-s-1.02-to-10.png) covers 1.02 ≤ s ≤ 10. Both vertical axes are linear. At the left endpoint the derivative is about −2499.93.
